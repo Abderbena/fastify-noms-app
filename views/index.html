@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <title>Hello Node!</title>
+    <meta name="description" content="Une application Node.js simple">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>
+          🌟 Hello Node!
+        </h1>
+        <p>
+          Bienvenue dans votre application Node.js sur Express
+        </p>
+      </header>
+
+      <main>
+        <!-- Formulaire pour soumettre un nom -->
+        <section class="form-section">
+          <h2>Ajouter un nom</h2>
+          <form id="nomForm">
+            <div class="form-group">
+              <input 
+                type="text" 
+                id="nomInput" 
+                name="nom" 
+                placeholder="Entrez un nom..." 
+                required
+                autocomplete="off"
+              >
+              <button type="submit">Ajouter</button>
+            </div>
+            <div id="message" class="message"></div>
+          </form>
+        </section>
+
+        <!-- Section pour afficher les noms -->
+        <section class="noms-section">
+          <div class="section-header">
+            <h2>Liste des noms</h2>
+            <button id="clearBtn" class="clear-btn" style="display: none;">Effacer tout</button>
+          </div>
+          <ul id="nomsList" class="noms-list">
+            <li class="empty-message">Aucun nom ajouté pour le moment</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          Créé avec ❤️ sur Glitch
+        </p>
+      </footer>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
+
